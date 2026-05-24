@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Environment
+.env
+*.local
+
+# ML model files (large binaries — upload to Render disk separately)
+backend/model.h5
+backend/class_names.json
+backend/best_checkpoint.h5
+training/best_checkpoint.h5
+
+# Dataset (download via Kaggle CLI)
+training/data/
+
+# Training evaluation outputs
+training/evaluation/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
