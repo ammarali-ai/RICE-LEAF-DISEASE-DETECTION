@@ -1,0 +1,527 @@
+{
+  "random_split": {
+    "random_forest": {
+      "accuracy": 0.8774193548387097,
+      "ci95": [
+        0.8606451612903225,
+        0.8929193548387097
+      ],
+      "macro_precision": 0.9169203597234803,
+      "macro_recall": 0.8301622793270041,
+      "macro_f1": 0.8631915428969622,
+      "n_test": 1550,
+      "val_accuracy": 0.8780645161290322,
+      "tta_used": null,
+      "best_epoch": null,
+      "train_minutes_cpu": null,
+      "params": null
+    },
+    "svm": {
+      "accuracy": 0.9232258064516129,
+      "ci95": [
+        0.9103225806451613,
+        0.9354838709677419
+      ],
+      "macro_precision": 0.9317735309715329,
+      "macro_recall": 0.9004687379422162,
+      "macro_f1": 0.9147224194244629,
+      "n_test": 1550,
+      "val_accuracy": 0.9096774193548387,
+      "tta_used": null,
+      "best_epoch": null,
+      "train_minutes_cpu": null,
+      "params": null
+    },
+    "cnn": {
+      "accuracy": 0.8335483870967741,
+      "ci95": [
+        0.8161290322580645,
+        0.8509677419354839
+      ],
+      "macro_precision": 0.8254506883065778,
+      "macro_recall": 0.7821862277909736,
+      "macro_f1": 0.7992038701987193,
+      "n_test": 1550,
+      "val_accuracy": 0.8425806451612903,
+      "tta_used": null,
+      "best_epoch": 16,
+      "train_minutes_cpu": 53.7,
+      "params": 1876970
+    },
+    "effnet_b0": {
+      "accuracy": 0.9658064516129032,
+      "ci95": [
+        0.9561290322580646,
+        0.9741935483870968
+      ],
+      "macro_precision": 0.9710104984274708,
+      "macro_recall": 0.9588883106251123,
+      "macro_f1": 0.9646271613253521,
+      "n_test": 1550,
+      "val_accuracy": 0.9741935483870968,
+      "tta_used": null,
+      "best_epoch": 8,
+      "train_minutes_cpu": 42.1,
+      "params": 4020358
+    },
+    "clean_subset": {
+      "n_test": 1550,
+      "n_no_near_duplicate": 544,
+      "n_near_duplicate": 1006,
+      "models": {
+        "svm": {
+          "acc_all": 0.9232258064516129,
+          "acc_all_reported": 0.9232258064516129,
+          "acc_no_near_duplicate": 0.8253676470588235,
+          "acc_near_duplicate": 0.9761431411530815
+        },
+        "random_forest": {
+          "acc_all": 0.8774193548387097,
+          "acc_all_reported": 0.8774193548387097,
+          "acc_no_near_duplicate": 0.7555147058823529,
+          "acc_near_duplicate": 0.9433399602385686
+        },
+        "cnn": {
+          "acc_all": 0.8335483870967741,
+          "acc_all_reported": 0.8335483870967741,
+          "acc_no_near_duplicate": 0.8033088235294118,
+          "acc_near_duplicate": 0.8499005964214712
+        },
+        "effnet_b0": {
+          "acc_all": 0.9658064516129032,
+          "acc_all_reported": 0.9658064516129032,
+          "acc_no_near_duplicate": 0.9356617647058824,
+          "acc_near_duplicate": 0.9821073558648111
+        }
+      }
+    },
+    "duplicate_check": {
+      "phash_max_hamming": 8,
+      "embedding_cosine_threshold": 0.95,
+      "exact_duplicates_removed_before_split": 74,
+      "val": {
+        "n": 1550,
+        "phash_near_dup": 746,
+        "embedding_near_dup": 920,
+        "either": 1022,
+        "share_either": 0.6593548387096774,
+        "same_label_when_flagged": 0.9853228962818004,
+        "phash_distance_percentiles": {
+          "1": 0.0,
+          "5": 2.0,
+          "25": 6.0,
+          "50": 10.0
+        },
+        "cosine_percentiles": {
+          "50": 0.9582000374794006,
+          "75": 0.974990963935852,
+          "95": 0.9872390627861023,
+          "99": 0.9916604161262512
+        }
+      },
+      "test": {
+        "n": 1550,
+        "phash_near_dup": 717,
+        "embedding_near_dup": 894,
+        "either": 1006,
+        "share_either": 0.6490322580645161,
+        "same_label_when_flagged": 0.9860834990059643,
+        "phash_distance_percentiles": {
+          "1": 0.0,
+          "5": 2.0,
+          "25": 6.0,
+          "50": 10.0
+        },
+        "cosine_percentiles": {
+          "50": 0.9557397365570068,
+          "75": 0.973003089427948,
+          "95": 0.9868038892745972,
+          "99": 0.9926241636276245
+        }
+      }
+    }
+  },
+  "group_split": {
+    "random_forest": {
+      "accuracy": 0.5026041666666666,
+      "ci95": [
+        0.4765625,
+        0.5260579427083333
+      ],
+      "macro_precision": 0.41325027730125063,
+      "macro_recall": 0.37272718670943944,
+      "macro_f1": 0.35333832143240046,
+      "n_test": 1536,
+      "val_accuracy": 0.4990240728692258,
+      "tta_used": null,
+      "best_epoch": null,
+      "train_minutes_cpu": null,
+      "params": null
+    },
+    "svm": {
+      "accuracy": 0.46875,
+      "ci95": [
+        0.443359375,
+        0.49350585937499997
+      ],
+      "macro_precision": 0.4348278788964908,
+      "macro_recall": 0.383998301319613,
+      "macro_f1": 0.3856657687402792,
+      "n_test": 1536,
+      "val_accuracy": 0.4385165907612232,
+      "tta_used": null,
+      "best_epoch": null,
+      "train_minutes_cpu": null,
+      "params": null
+    },
+    "cnn": {
+      "accuracy": 0.734375,
+      "ci95": [
+        0.7102864583333334,
+        0.7545572916666666
+      ],
+      "macro_precision": 0.6625695047304687,
+      "macro_recall": 0.6619825236533943,
+      "macro_f1": 0.6599541013119792,
+      "n_test": 1536,
+      "val_accuracy": 0.6499674690956408,
+      "tta_used": true,
+      "best_epoch": 18,
+      "train_minutes_cpu": 61.7,
+      "params": 1876970
+    },
+    "effnet_b0": {
+      "accuracy": 0.8196614583333334,
+      "ci95": [
+        0.8001139322916667,
+        0.837890625
+      ],
+      "macro_precision": 0.8038108209605943,
+      "macro_recall": 0.7667681817269518,
+      "macro_f1": 0.7752638285673962,
+      "n_test": 1536,
+      "val_accuracy": 0.7169811320754716,
+      "tta_used": true,
+      "best_epoch": 8,
+      "train_minutes_cpu": 50.5,
+      "params": 4020358
+    },
+    "effnet_b0_256": {
+      "accuracy": 0.798828125,
+      "ci95": [
+        0.7786295572916667,
+        0.817724609375
+      ],
+      "macro_precision": 0.7909566221376979,
+      "macro_recall": 0.7368102849410842,
+      "macro_f1": 0.7425310970930077,
+      "n_test": 1536,
+      "val_accuracy": 0.7319453480806767,
+      "tta_used": true,
+      "best_epoch": 7,
+      "train_minutes_cpu": 74.9,
+      "params": 4020358
+    },
+    "effnet_b0_seeds": {
+      "seeds": [
+        42,
+        1,
+        2
+      ],
+      "per_seed": {
+        "42": {
+          "accuracy": 0.8196614583333334,
+          "ci95": [
+            0.8001139322916667,
+            0.837890625
+          ],
+          "macro_precision": 0.8038108209605943,
+          "macro_recall": 0.7667681817269518,
+          "macro_f1": 0.7752638285673962,
+          "n_test": 1536,
+          "val_accuracy": 0.7169811320754716,
+          "tta_used": true,
+          "best_epoch": 8,
+          "train_minutes_cpu": 50.5,
+          "params": 4020358
+        },
+        "1": {
+          "accuracy": 0.7962239583333334,
+          "ci95": [
+            0.775390625,
+            0.814453125
+          ],
+          "macro_precision": 0.7597970046909038,
+          "macro_recall": 0.7484491185947431,
+          "macro_f1": 0.7440581574278468,
+          "n_test": 1536,
+          "val_accuracy": 0.745608327911516,
+          "tta_used": true,
+          "best_epoch": 8,
+          "train_minutes_cpu": 49.1,
+          "params": 4020358
+        },
+        "2": {
+          "accuracy": 0.814453125,
+          "ci95": [
+            0.7942545572916667,
+            0.8326822916666666
+          ],
+          "macro_precision": 0.7775571419734227,
+          "macro_recall": 0.7453463939244701,
+          "macro_f1": 0.7483588992575544,
+          "n_test": 1536,
+          "val_accuracy": 0.7358490566037735,
+          "tta_used": true,
+          "best_epoch": 7,
+          "train_minutes_cpu": 52.0,
+          "params": 4020358
+        }
+      },
+      "acc_mean": 0.8101128472222223,
+      "acc_std": 0.012306811526699496,
+      "f1_mean": 0.7558936284175991,
+      "f1_std": 0.01691235008666294
+    },
+    "orb_audit": {
+      "query": "test",
+      "ref": "train",
+      "k": 30,
+      "min_inliers": 25,
+      "n_query": 1536,
+      "n_flagged": 81,
+      "share_flagged": 0.052734375,
+      "flagged_same_label": 0.1111111111111111,
+      "inlier_percentiles": {
+        "50": 7.0,
+        "75": 9.0,
+        "90": 14.0,
+        "95": 30.25,
+        "99": 321.25000000000045
+      },
+      "random_pair_inlier_percentiles": {
+        "50": 3.0,
+        "90": 5.0,
+        "99": 7.0
+      }
+    },
+    "group_bootstrap": {
+      "n_test": 1536,
+      "n_test_groups": 320,
+      "models": {
+        "cnn_s42": {
+          "accuracy": 0.734375,
+          "group_ci95": [
+            0.669247130914114,
+            0.7976006368382342
+          ]
+        },
+        "effnet_b0_256_s42": {
+          "accuracy": 0.798828125,
+          "group_ci95": [
+            0.7247027495243721,
+            0.8727645810363145
+          ]
+        },
+        "effnet_b0_s1": {
+          "accuracy": 0.7962239583333334,
+          "group_ci95": [
+            0.7170849362613892,
+            0.8694436798171388
+          ]
+        },
+        "effnet_b0_s2": {
+          "accuracy": 0.814453125,
+          "group_ci95": [
+            0.7489528336977963,
+            0.881466939469952
+          ]
+        },
+        "effnet_b0_s42": {
+          "accuracy": 0.8196614583333334,
+          "group_ci95": [
+            0.7524258620487173,
+            0.8846897513847463
+          ]
+        },
+        "random_forest": {
+          "accuracy": 0.5026041666666666,
+          "group_ci95": [
+            0.42365014021424585,
+            0.5901218112542789
+          ]
+        },
+        "svm": {
+          "accuracy": 0.46875,
+          "group_ci95": [
+            0.39806257329863864,
+            0.5479355758887021
+          ]
+        }
+      }
+    }
+  },
+  "dataset_random": {
+    "total_after_dedup": 10333,
+    "exact_duplicates_removed": 74,
+    "per_class": {
+      "bacterial_leaf_blight": 471,
+      "bacterial_leaf_streak": 380,
+      "bacterial_panicle_blight": 336,
+      "blast": 1728,
+      "brown_spot": 953,
+      "dead_heart": 1429,
+      "downy_mildew": 618,
+      "hispa": 1589,
+      "normal": 1749,
+      "tungro": 1080
+    },
+    "per_split": {
+      "train": 7233,
+      "test": 1550,
+      "val": 1550
+    },
+    "per_class_split": {
+      "bacterial_leaf_blight": {
+        "test": 71,
+        "train": 330,
+        "val": 70
+      },
+      "bacterial_leaf_streak": {
+        "test": 57,
+        "train": 266,
+        "val": 57
+      },
+      "bacterial_panicle_blight": {
+        "test": 51,
+        "train": 235,
+        "val": 50
+      },
+      "blast": {
+        "test": 259,
+        "train": 1210,
+        "val": 259
+      },
+      "brown_spot": {
+        "test": 143,
+        "train": 667,
+        "val": 143
+      },
+      "dead_heart": {
+        "test": 214,
+        "train": 1000,
+        "val": 215
+      },
+      "downy_mildew": {
+        "test": 92,
+        "train": 433,
+        "val": 93
+      },
+      "hispa": {
+        "test": 239,
+        "train": 1112,
+        "val": 238
+      },
+      "normal": {
+        "test": 262,
+        "train": 1224,
+        "val": 263
+      },
+      "tungro": {
+        "test": 162,
+        "train": 756,
+        "val": 162
+      }
+    },
+    "original_sizes": [
+      [
+        "480x640",
+        10329
+      ],
+      [
+        "640x480",
+        4
+      ]
+    ]
+  },
+  "dataset_group": {
+    "total_after_dedup": 10333,
+    "exact_duplicates_removed": 74,
+    "phash_threshold": 12,
+    "orb_min_inliers": 20,
+    "n_groups": 2089,
+    "largest_group": 168,
+    "singleton_groups": 887,
+    "images_in_multi_image_groups": 9446,
+    "per_class": {
+      "bacterial_leaf_blight": 471,
+      "bacterial_leaf_streak": 380,
+      "bacterial_panicle_blight": 336,
+      "blast": 1728,
+      "brown_spot": 953,
+      "dead_heart": 1429,
+      "downy_mildew": 618,
+      "hispa": 1589,
+      "normal": 1749,
+      "tungro": 1080
+    },
+    "per_split": {
+      "train": 7260,
+      "val": 1537,
+      "test": 1536
+    },
+    "per_class_split": {
+      "bacterial_leaf_blight": {
+        "test": 67,
+        "train": 344,
+        "val": 60
+      },
+      "bacterial_leaf_streak": {
+        "test": 52,
+        "train": 262,
+        "val": 66
+      },
+      "bacterial_panicle_blight": {
+        "test": 74,
+        "train": 212,
+        "val": 50
+      },
+      "blast": {
+        "test": 260,
+        "train": 1210,
+        "val": 258
+      },
+      "brown_spot": {
+        "test": 137,
+        "train": 674,
+        "val": 142
+      },
+      "dead_heart": {
+        "test": 214,
+        "train": 1002,
+        "val": 213
+      },
+      "downy_mildew": {
+        "test": 83,
+        "train": 432,
+        "val": 103
+      },
+      "hispa": {
+        "test": 239,
+        "train": 1113,
+        "val": 237
+      },
+      "normal": {
+        "test": 248,
+        "train": 1255,
+        "val": 246
+      },
+      "tungro": {
+        "test": 162,
+        "train": 756,
+        "val": 162
+      }
+    },
+    "groups_crossing_splits": 0
+  }
+}

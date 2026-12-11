@@ -1,0 +1,31 @@
+{
+  "n_test": 1550,
+  "n_no_near_duplicate": 544,
+  "n_near_duplicate": 1006,
+  "models": {
+    "svm": {
+      "acc_all": 0.9232258064516129,
+      "acc_all_reported": 0.9232258064516129,
+      "acc_no_near_duplicate": 0.8253676470588235,
+      "acc_near_duplicate": 0.9761431411530815
+    },
+    "random_forest": {
+      "acc_all": 0.8774193548387097,
+      "acc_all_reported": 0.8774193548387097,
+      "acc_no_near_duplicate": 0.7555147058823529,
+      "acc_near_duplicate": 0.9433399602385686
+    },
+    "cnn": {
+      "acc_all": 0.8335483870967741,
+      "acc_all_reported": 0.8335483870967741,
+      "acc_no_near_duplicate": 0.8033088235294118,
+      "acc_near_duplicate": 0.8499005964214712
+    },
+    "effnet_b0": {
+      "acc_all": 0.9658064516129032,
+      "acc_all_reported": 0.9658064516129032,
+      "acc_no_near_duplicate": 0.9356617647058824,
+      "acc_near_duplicate": 0.9821073558648111
+    }
+  }
+}

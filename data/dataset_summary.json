@@ -1,0 +1,83 @@
+{
+  "total_after_dedup": 10333,
+  "exact_duplicates_removed": 74,
+  "per_class": {
+    "bacterial_leaf_blight": 471,
+    "bacterial_leaf_streak": 380,
+    "bacterial_panicle_blight": 336,
+    "blast": 1728,
+    "brown_spot": 953,
+    "dead_heart": 1429,
+    "downy_mildew": 618,
+    "hispa": 1589,
+    "normal": 1749,
+    "tungro": 1080
+  },
+  "per_split": {
+    "train": 7233,
+    "test": 1550,
+    "val": 1550
+  },
+  "per_class_split": {
+    "bacterial_leaf_blight": {
+      "test": 71,
+      "train": 330,
+      "val": 70
+    },
+    "bacterial_leaf_streak": {
+      "test": 57,
+      "train": 266,
+      "val": 57
+    },
+    "bacterial_panicle_blight": {
+      "test": 51,
+      "train": 235,
+      "val": 50
+    },
+    "blast": {
+      "test": 259,
+      "train": 1210,
+      "val": 259
+    },
+    "brown_spot": {
+      "test": 143,
+      "train": 667,
+      "val": 143
+    },
+    "dead_heart": {
+      "test": 214,
+      "train": 1000,
+      "val": 215
+    },
+    "downy_mildew": {
+      "test": 92,
+      "train": 433,
+      "val": 93
+    },
+    "hispa": {
+      "test": 239,
+      "train": 1112,
+      "val": 238
+    },
+    "normal": {
+      "test": 262,
+      "train": 1224,
+      "val": 263
+    },
+    "tungro": {
+      "test": 162,
+      "train": 756,
+      "val": 162
+    }
+  },
+  "original_sizes": [
+    [
+      "480x640",
+      10329
+    ],
+    [
+      "640x480",
+      4
+    ]
+  ]
+}

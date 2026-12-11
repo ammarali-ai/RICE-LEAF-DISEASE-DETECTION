@@ -1,0 +1,80 @@
+{
+  "total_after_dedup": 10333,
+  "exact_duplicates_removed": 74,
+  "phash_threshold": 12,
+  "orb_min_inliers": 20,
+  "n_groups": 2089,
+  "largest_group": 168,
+  "singleton_groups": 887,
+  "images_in_multi_image_groups": 9446,
+  "per_class": {
+    "bacterial_leaf_blight": 471,
+    "bacterial_leaf_streak": 380,
+    "bacterial_panicle_blight": 336,
+    "blast": 1728,
+    "brown_spot": 953,
+    "dead_heart": 1429,
+    "downy_mildew": 618,
+    "hispa": 1589,
+    "normal": 1749,
+    "tungro": 1080
+  },
+  "per_split": {
+    "train": 7260,
+    "val": 1537,
+    "test": 1536
+  },
+  "per_class_split": {
+    "bacterial_leaf_blight": {
+      "test": 67,
+      "train": 344,
+      "val": 60
+    },
+    "bacterial_leaf_streak": {
+      "test": 52,
+      "train": 262,
+      "val": 66
+    },
+    "bacterial_panicle_blight": {
+      "test": 74,
+      "train": 212,
+      "val": 50
+    },
+    "blast": {
+      "test": 260,
+      "train": 1210,
+      "val": 258
+    },
+    "brown_spot": {
+      "test": 137,
+      "train": 674,
+      "val": 142
+    },
+    "dead_heart": {
+      "test": 214,
+      "train": 1002,
+      "val": 213
+    },
+    "downy_mildew": {
+      "test": 83,
+      "train": 432,
+      "val": 103
+    },
+    "hispa": {
+      "test": 239,
+      "train": 1113,
+      "val": 237
+    },
+    "normal": {
+      "test": 248,
+      "train": 1255,
+      "val": 246
+    },
+    "tungro": {
+      "test": 162,
+      "train": 756,
+      "val": 162
+    }
+  },
+  "groups_crossing_splits": 0
+}

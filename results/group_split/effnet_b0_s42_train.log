@@ -1,0 +1,11 @@
+{"epoch": 1, "train_loss": 2.33768214957904, "train_acc": 0.43307522123893805, "val_acc": 0.5439167208848406, "minutes": 8.007876698176066}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+resumed at epoch 1
+{"epoch": 2, "train_loss": 1.093877711391027, "train_acc": 0.7809734513274337, "val_acc": 0.5744957709824333, "minutes": 14.255808289845785}
+{"epoch": 3, "train_loss": 0.8491246386439399, "train_acc": 0.8827433628318584, "val_acc": 0.6701366297983083, "minutes": 20.585817046960194}
+{"epoch": 4, "train_loss": 0.72644441818769, "train_acc": 0.9358407079646017, "val_acc": 0.697462589459987, "minutes": 26.362829943497974}
+{"epoch": 5, "train_loss": 0.6611354482912384, "train_acc": 0.9623893805309734, "val_acc": 0.7163305139882888, "minutes": 32.10464398463567}
+{"epoch": 6, "train_loss": 0.6247515594009805, "train_acc": 0.9751106194690266, "val_acc": 0.7026675341574495, "minutes": 37.713865518569946}
+{"epoch": 7, "train_loss": 0.6054069323349843, "train_acc": 0.980641592920354, "val_acc": 0.7065712426805465, "minutes": 43.45332069396973}
+{"epoch": 8, "train_loss": 0.596905452487743, "train_acc": 0.9828539823008849, "val_acc": 0.7169811320754716, "minutes": 49.28011481761932}
+effnet_b0_s42: acc=0.8197 CI95=[0.8001139322916667, 0.837890625] macroF1=0.7753

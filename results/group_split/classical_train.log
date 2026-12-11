@@ -1,0 +1,10 @@
+train (7260, 1888) 47s
+val (1537, 1888) 10s
+test (1536, 1888) 10s
+SVM C 1 val 0.4236 55s
+SVM C 10 val 0.4385 67s
+SVM C 100 val 0.4385 66s
+svm: acc=0.4688 CI95=[0.443359375, 0.49350585937499997] macroF1=0.3857
+RF sqrt val 0.4815 34s
+RF 0.05 val 0.499 70s
+random_forest: acc=0.5026 CI95=[0.4765625, 0.5260579427083333] macroF1=0.3533

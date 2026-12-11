@@ -1,0 +1,22 @@
+{
+  "query": "test",
+  "ref": "train",
+  "k": 30,
+  "min_inliers": 25,
+  "n_query": 1536,
+  "n_flagged": 81,
+  "share_flagged": 0.052734375,
+  "flagged_same_label": 0.1111111111111111,
+  "inlier_percentiles": {
+    "50": 7.0,
+    "75": 9.0,
+    "90": 14.0,
+    "95": 30.25,
+    "99": 321.25000000000045
+  },
+  "random_pair_inlier_percentiles": {
+    "50": 3.0,
+    "90": 5.0,
+    "99": 7.0
+  }
+}

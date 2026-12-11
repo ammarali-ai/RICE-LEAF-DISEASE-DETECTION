@@ -1,0 +1,45 @@
+{
+  "phash_max_hamming": 8,
+  "embedding_cosine_threshold": 0.95,
+  "exact_duplicates_removed_before_split": 74,
+  "val": {
+    "n": 1550,
+    "phash_near_dup": 746,
+    "embedding_near_dup": 920,
+    "either": 1022,
+    "share_either": 0.6593548387096774,
+    "same_label_when_flagged": 0.9853228962818004,
+    "phash_distance_percentiles": {
+      "1": 0.0,
+      "5": 2.0,
+      "25": 6.0,
+      "50": 10.0
+    },
+    "cosine_percentiles": {
+      "50": 0.9582000374794006,
+      "75": 0.974990963935852,
+      "95": 0.9872390627861023,
+      "99": 0.9916604161262512
+    }
+  },
+  "test": {
+    "n": 1550,
+    "phash_near_dup": 717,
+    "embedding_near_dup": 894,
+    "either": 1006,
+    "share_either": 0.6490322580645161,
+    "same_label_when_flagged": 0.9860834990059643,
+    "phash_distance_percentiles": {
+      "1": 0.0,
+      "5": 2.0,
+      "25": 6.0,
+      "50": 10.0
+    },
+    "cosine_percentiles": {
+      "50": 0.9557397365570068,
+      "75": 0.973003089427948,
+      "95": 0.9868038892745972,
+      "99": 0.9926241636276245
+    }
+  }
+}
