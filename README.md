@@ -111,6 +111,8 @@ This is portfolio and research-preparation work, not the original 2024 submissio
 
 ## Documents and earlier version
 
+A one-page summary is in [`docs/Rice_Leaf_Disease_Detection_One_Page_Summary.pdf`](docs/Rice_Leaf_Disease_Detection_One_Page_Summary.pdf). Per-class results for every model, the seed and ablation tables, and all confusion matrices (as CSV) are in [`tables/`](tables/); every figure is in [`results/`](results/).
+
 The full project report is in [`docs/Rice_Leaf_Disease_Detection_Project_Report.pdf`](docs/Rice_Leaf_Disease_Detection_Project_Report.pdf). The repository's first version (a 2026 full-stack web app with a MobileNetV2 model) is kept unchanged on the branch [`v1-original`](../../tree/v1-original).
 
 ## Licence
