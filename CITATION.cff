@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it and the Paddy Doctor dataset paper."
+title: "Rice Leaf Disease Detection from Field Photographs: A Leakage-Aware Comparison of Random Forest, SVM, a Custom CNN and Transfer Learning with EfficientNet-B0"
+authors:
+  - family-names: "Ali"
+    given-names: "Muhammad Ammar"
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/ammarali-ai/RICE-LEAF-DISEASE-DETECTION"
+abstract: "Compares four classifiers on 10,333 rice field photos from the Paddy Doctor data and shows that a random split is inflated by near-duplicate photos (64.9% of test images have a near-copy in training). On a leak-free scene split, EfficientNet-B0 reaches 81.0% +/- 1.2 test accuracy over three seeds. Rebuilt in December 2026 with AI assistance."
+references:
+  - type: conference-paper
+    title: "Paddy Doctor: A visual image dataset for automated paddy disease classification and benchmarking"
+    authors:
+      - family-names: "Petchiammal"
+        given-names: "A"
+    doi: "10.1145/3570991.3570994"

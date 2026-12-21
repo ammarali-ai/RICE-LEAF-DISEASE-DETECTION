@@ -2,7 +2,7 @@
 near-duplicate in the training set (flags from duplicate_check.py). SVM and Random Forest
 are re-fitted with the hyper-parameters already chosen on validation (deterministic);
 the neural networks are loaded from their best-validation checkpoints."""
-import json, os, sys
+import json, os
 import numpy as np
 import pandas as pd
 import torch

@@ -7,7 +7,7 @@ Features per image (computed on a 128x128 copy):
   * HOG shape/edge descriptor (16px cells, 2x2 blocks)     -> 1764 values
 Hyper-parameters are chosen on the validation split; the test split is used once.
 """
-import argparse, json, os, time
+import argparse, os, time
 import numpy as np
 from joblib import Parallel, delayed
 from skimage.color import rgb2gray, rgb2hsv

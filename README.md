@@ -85,7 +85,7 @@ Model weights (`models/`) and images (`data/`) are not stored in the repository;
 
 - **Data:** Paddy Doctor competition training set, 10 classes, 10,407 images (10,333 after removing 74 exact duplicates), field photos from Tamil Nadu, India. Paper: Petchiammal A *et al.*, "Paddy Doctor: A visual image dataset for automated paddy disease classification and benchmarking," CODS-COMAD 2023, [doi:10.1145/3570991.3570994](https://doi.org/10.1145/3570991.3570994).
 - **Copy used:** public Hugging Face mirror [`PawanKapakayala/paddy-disease-classification`](https://huggingface.co/datasets/PawanKapakayala/paddy-disease-classification), downloaded 10 Dec 2026.
-- **Licence:** the mirror does not state a licence; the authors describe the data as openly released for research. It is used here for **non-commercial research and education only**, and images are not redistributed in this repository. Confirm the terms with the dataset authors before any commercial use of the data or of models trained on it.
+- **Licence:** the mirror does not state a licence; the authors describe the data as openly released for research, and the IEEE DataPort record of the parent dataset ([doi:10.21227/hz4v-af08](https://doi.org/10.21227/hz4v-af08)) lists Creative Commons Attribution (CC BY 4.0; checked 21 Dec 2026). Please credit the dataset authors. It is used here for **non-commercial research and education only**, and images are not redistributed in this repository. Confirm the terms with the dataset authors before any commercial use of the data or of models trained on it.
 - **Code licence:** MIT (see `LICENSE`).
 
 ## How to cite
@@ -105,6 +105,7 @@ This project was rebuilt in December 2026 with substantial help from an AI assis
 - **The AI assistant** selected and downloaded the dataset, wrote the code, ran all experiments on a cloud CPU machine, designed the near-duplicate audit, produced all figures and tables from the saved results, and drafted the README and reports.
 - **The author** defined the project (based on the author's 2024 final year project), directed the work and the honesty rules, and is responsible for reviewing and defending it.
 - **Not yet done:** the author has not yet re-run the code on the author's own computer. Until that is done, nothing here should claim that the author personally reproduced the results.
+- **Re-run check (21 Dec 2026):** on a fresh machine the data download (SHA-256 checked), data preparation, random split, Random Forest and SVM were re-run by the AI assistant and matched the reported results exactly (identical confusion matrices). The scene grouping and the neural networks were not re-run.
 - No result was typed by hand or tuned to match the CV figure; every number comes from files written by the code.
 
 This is portfolio and research-preparation work, not the original 2024 submission, and should not be submitted to a university or examiner as unaided work.
@@ -113,7 +114,7 @@ This is portfolio and research-preparation work, not the original 2024 submissio
 
 A one-page summary is in [`docs/Rice_Leaf_Disease_Detection_One_Page_Summary.pdf`](docs/Rice_Leaf_Disease_Detection_One_Page_Summary.pdf). Per-class results for every model, the seed and ablation tables, and all confusion matrices (as CSV) are in [`tables/`](tables/); every figure is in [`results/`](results/).
 
-The full project report is in [`docs/Rice_Leaf_Disease_Detection_Project_Report.pdf`](docs/Rice_Leaf_Disease_Detection_Project_Report.pdf). The repository's first version (a 2026 full-stack web app with a MobileNetV2 model) is kept unchanged on the branch [`v1-original`](../../tree/v1-original).
+The project report, the thesis and the final submission report are in [`docs/`](docs/): [Project Report](docs/Rice_Leaf_Disease_Detection_Project_Report.pdf), [Thesis](docs/Rice_Leaf_Disease_Detection_Thesis.pdf) and [Final Submission Report](docs/Rice_Leaf_Disease_Detection_Final_Submission_Report.pdf). The declaration pages carry the author's typed signature (21 December 2026) and the honest AI-use statement. The repository's first version (a 2026 full-stack web app with a MobileNetV2 model) is kept unchanged on the branch [`v1-original`](../../tree/v1-original).
 
 ## Licence
 
