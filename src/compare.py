@@ -75,8 +75,8 @@ for i, (exp, lab, col) in enumerate([('random_split', 'Exp. 1: random split', '#
         if a:
             ax.text(xi + (i - 0.5) * w, a + 2.2, f'{a:.1f}', ha='center', fontsize=8.5)
 ax.axhline(10, color='grey', ls=':', lw=1); ax.text(3.55, 11, 'chance (10 classes)', fontsize=7.5, color='grey', ha='right')
-ax.set_xticks(x, list(NAMES.values()), fontsize=9); ax.set_ylim(0, 105); ax.set_ylabel('Test accuracy (%)')
-ax.legend(loc='upper left', fontsize=9); ax.set_title('Test accuracy with 95% bootstrap interval')
+ax.set_xticks(x, list(NAMES.values()), fontsize=9); ax.set_ylim(0, 118); ax.set_ylabel('Test accuracy (%)')
+ax.legend(loc='upper center', ncol=2, fontsize=9); ax.set_title('Test accuracy with 95% bootstrap interval')
 fig.tight_layout(); fig.savefig(os.path.join(R, 'comparison.png'), dpi=160); plt.close(fig)
 
 # ---- training curves ----
@@ -101,6 +101,6 @@ if m1 and m2:
     ax.bar(x - 0.2, [m1['per_class'][c]['f1-score'] * 100 for c in CLASSES], 0.4, color='#9fb3c8', label='Exp. 1: random split')
     ax.bar(x + 0.2, [m2['per_class'][c]['f1-score'] * 100 for c in CLASSES], 0.4, color='#1f5f8b', label='Exp. 2: scene split')
     ax.set_xticks(x, [c.replace('bacterial_', 'bact. ').replace('_', ' ') for c in CLASSES], rotation=30, ha='right', fontsize=9)
-    ax.set_ylabel('F1-score (%)'); ax.set_ylim(0, 105); ax.legend(fontsize=9); ax.set_title('EfficientNet-B0 per-class F1 on the test set (seed 42)')
+    ax.set_ylabel('F1-score (%)'); ax.set_ylim(0, 118); ax.legend(loc='upper center', ncol=2, fontsize=9); ax.set_title('EfficientNet-B0 per-class F1 on the test set (seed 42)')
     fig.tight_layout(); fig.savefig(os.path.join(R, 'perclass_f1.png'), dpi=160); plt.close(fig)
 print('summary written')
